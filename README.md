@@ -1,45 +1,60 @@
-<h1 align="center">Hi 👋, I'm Kenny</h1>
-<h3 align="center">M.Tech Computer Science | Building real-world tech 🚀</h3>
+# Hi, I'm Kenny 👋✨  
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kenny-777-tech&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
+🎓 **M.Tech Computer Science & Engineering Student**  
+💻 Aspiring **Software Engineer | Web Developer | AI Enthusiast**  
 
 ---
 
-## 👨‍💻 About Me
-- 🎓 M.Tech Computer Science student  
-- 🤖 AI, Machine Learning & Voice-based Systems    
-- 🛠 Love building **real-world projects**
-- 🚀 Always learning & experimenting
+## 🚀 About Me  
+I’m an M.Tech CSE student with a strong foundation in software development and a growing interest in artificial intelligence. I enjoy building real-world applications that combine clean design, solid backend logic, and intelligent systems.
+
+I’ve worked on projects ranging from **web applications** to **AI-driven systems**, including **LLM-based conversational chatbots** and **multimodal applications with voice and vision control**. I’m always curious to learn new technologies and turn ideas into working solutions.
 
 ---
 
-## 🧠 Tech Stack
-**Languages:** Python, Java, C, JavaScript  
-**AI/ML:** NLP, Speech Recognition, Computer Vision  
-**Blockchain:** Ethereum, Solidity  
-**Web & Tools:** HTML, CSS, Git, GitHub, Linux  
+## 🧠 What I’m Working On  
+- 🤖 AI-powered systems using **Large Language Models (LLMs)**  
+- 🩺 **AI Doctor / AI Professor** (Final Year Project – ongoing)  
+- 🌐 Web applications with clean UI and scalable logic  
 
 ---
 
-## 🚀 Featured Projects
-🔹 **AI Doctor – Voice & Vision Assistant**  
-🔹 **Blockchain Applications**  
-🔹 **Network Programming Projects**
+## 🛠️ Tech Stack  
 
-⬇️ Scroll down to explore my work
+**Languages:**  
+`Python` | `Java` | `JavaScript` | `C#`  
+
+**Web Technologies:**  
+`HTML` | `CSS` | `React JS`  
+
+**Databases:**  
+`MySQL` | `Oracle SQL` | `SQL Server`  
+
+**Tools & Platforms:**  
+`Streamlit` | `Eclipse` | `Visual Studio` | `Android Studio` | `GitHub`  
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kenny-777-tech&show_icons=true&theme=tokyonight" />
-</p>
+## 📌 Projects Highlights  
+- 🤖 **Conversational Chatbot using LLMs & Streamlit**  
+- 🩺 **AI Doctor with Voice and Vision Control**  
+- 🎓 **Final Year AI System (Ongoing)**  
+- 🕵️ **DeepFake Detection using Deep Learning**  
 
 ---
 
-## 📫 Contact
-📧 Email: kennizkennith777@gmail.com
+## 🌱 Currently Learning  
+- Advanced AI & LLM integration  
+- System design & scalable architectures  
+- Real-world deployment of intelligent applications  
 
-⭐ *Thanks for visiting my profile!*
+---
+
+## 🤝 Let’s Connect  
+- 💼 LinkedIn: [linkedin.com/in/kenniz](https://linkedin.com/in/kenniz)  
+- 💻 GitHub: [kenny-777-tech](https://github.com/kenny-777-tech)  
+- 📧 Email: kennizkennith777@gmail.com  
+
+---
+
+⭐ *Always learning, always building.*  
